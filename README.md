@@ -1,2 +1,1 @@
-# sayanggmaafinakuyaa
-Aku Minta Maaf yaa sayanggg
+# firr
